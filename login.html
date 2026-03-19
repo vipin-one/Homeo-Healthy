@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Healthy Homeo – Secure Access</title>
+
+<link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:#f9fafb;
+color:#1e293b;
+min-height:100vh;
+}
+
+/* NAVBAR */
+
+.header{
+position:sticky;
+top:0;
+z-index:1000;
+background:white;
+border-bottom:1px solid #e5e7eb;
+height:80px;
+display:flex;
+align-items:center;
+}
+
+.navbar-nav .nav-link{
+color:#374151 !important;
+font-weight:500;
+margin-left:10px;
+}
+
+.navbar-nav .nav-link:hover{
+color:#6366f1 !important;
+}
+
+.btn-gradient{
+background:linear-gradient(90deg,#6366f1,#8b5cf6);
+border:none;
+border-radius:30px;
+padding:8px 18px;
+font-weight:600;
+color:white;
+}
+
+/* AUTH WRAPPER */
+
+.auth-wrapper{
+min-height:calc(100vh - 80px);
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+/* MAIN CARD */
+
+.main-card{
+width:100%;
+max-width:900px;
+background:white;
+border-radius:18px;
+display:flex;
+overflow:hidden;
+border:1px solid #e5e7eb;
+box-shadow:0 20px 40px rgba(0,0,0,.08);
+}
+
+/* LEFT */
+
+.left-section{
+width:100%;
+padding:40px;
+}
+
+/* RIGHT BANNER */
+
+.right-section{
+width:100%;
+padding:40px;
+background:linear-gradient(135deg,#6366f1,#8b5cf6);
+color:white;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+/* CARTOON */
+
+.cartoon-banner{
+font-size:120px;
+transition:.3s;
+}
+
+.cartoon-banner.happy{
+transform:scale(1.1);
+}
+
+.cartoon-banner.superhappy{
+animation:bounce .6s infinite alternate;
+}
+
+@keyframes bounce{
+from{transform:translateY(0)}
+to{transform:translateY(-15px)}
+}
+
+/* INPUT */
+
+input,select{
+width:100%;
+padding:12px;
+margin:12px 0;
+border-radius:8px;
+border:1px solid #e5e7eb;
+outline:none;
+}
+
+/* BUTTON */
+
+button{
+width:100%;
+padding:12px;
+margin-top:20px;
+border:none;
+border-radius:30px;
+background:linear-gradient(90deg,#6366f1,#8b5cf6);
+color:white;
+font-weight:600;
+cursor:pointer;
+}
+
+.link{
+text-align:center;
+margin-top:20px;
+}
+
+.link a{
+text-decoration:none;
+color:#6366f1;
+font-weight:500;
+cursor:pointer;
+}
+
+#loginMsg,#regMsg{
+margin-top:15px;
+}
+
+@media(max-width:768px){
+
+.main-card{
+flex-direction:column;
+}
+
+.cartoon-banner{
+font-size:90px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg header">
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="index.html">
+🩺 Healthy Homeo
+</a>
+
+<button class="navbar-toggler bg-light" data-bs-toggle="collapse" data-bs-target="#navMenu">
+☰
+</button>
+
+<div class="collapse navbar-collapse" id="navMenu">
+
+<ul class="navbar-nav ms-auto align-items-lg-center">
+
+<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="index.html#benefits">Benefits</a></li>
+<li class="nav-item"><a class="nav-link" href="index.html#services">Services</a></li>
+<li class="nav-item"><a class="nav-link" href="index.html#documentation">Documentation</a></li>
+
+<li class="nav-item"><a class="nav-link" href="patient-dashboard.html">Patient</a></li>
+<li class="nav-item"><a class="nav-link" href="admin-dashboard.html">Admin</a></li>
+
+<li class="nav-item ms-lg-3">
+<a href="login.html" class="btn btn-gradient btn-sm">Login / Register</a>
+</li>
+
+</ul>
+
+</div>
+</div>
+</nav>
+
+
+<div class="auth-wrapper">
+
+<div class="main-card">
+
+<!-- LEFT FORM -->
+
+<div class="left-section">
+
+<!-- LOGIN -->
+
+<div id="loginForm">
+
+<h2>Login</h2>
+
+<select id="loginRole">
+<option value="patient">Patient</option>
+<option value="admin">Admin</option>
+</select>
+
+<input id="loginEmail" type="email" placeholder="Email">
+<input id="loginPass" type="password" placeholder="Password">
+
+<button onclick="superHappy();loginUser()">Login</button>
+
+<div id="loginMsg"></div>
+
+<div class="link">
+Don't have account?
+<a onclick="showRegister()">Register</a>
+</div>
+
+</div>
+
+
+<!-- REGISTER -->
+
+<div id="registerForm" style="display:none">
+
+<h2>Create Account</h2>
+
+<select id="regRole">
+<option value="patient">Patient</option>
+<option value="admin">Admin</option>
+</select>
+
+<input id="regName" placeholder="Full Name">
+<input id="regEmail" type="email" placeholder="Email">
+<input id="regPass" type="password" placeholder="Password">
+
+<button onclick="superHappy();registerUser()">Register</button>
+
+<div id="regMsg"></div>
+
+<div class="link">
+Already have account?
+<a onclick="showLogin()">Login</a>
+</div>
+
+</div>
+
+</div>
+
+
+<!-- RIGHT CARTOON BANNER -->
+
+<div class="right-section">
+
+<div id="cartoon" class="cartoon-banner">😢</div>
+
+<h3>Dr. Kirti Vikram Singh</h3>
+
+<p>
+Natural Healing with Homeopathy.<br>
+Smart AI health assistance and secure consultations.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+<script>
+
+/* CARTOON ANIMATION */
+
+const cartoon=document.getElementById("cartoon")
+
+function sad(){
+cartoon.innerHTML="😢"
+cartoon.className="cartoon-banner"
+}
+
+function happy(){
+cartoon.innerHTML="🙂"
+cartoon.className="cartoon-banner happy"
+}
+
+function veryHappy(){
+cartoon.innerHTML="😄"
+cartoon.className="cartoon-banner happy"
+}
+
+function superHappy(){
+cartoon.innerHTML="🤩"
+cartoon.className="cartoon-banner superhappy"
+}
+
+/* detect typing */
+
+document.addEventListener("input",()=>{
+
+happy()
+
+const inputs=document.querySelectorAll("input")
+
+let filled=true
+
+inputs.forEach(i=>{
+if(i.value.trim()===""){
+filled=false
+}
+})
+
+if(filled){
+veryHappy()
+}
+
+})
+
+document.querySelector(".main-card").addEventListener("mouseleave",()=>{
+sad()
+})
+
+
+/* FORM SWITCH */
+
+function showRegister(){
+loginForm.style.display="none"
+registerForm.style.display="block"
+}
+
+function showLogin(){
+loginForm.style.display="block"
+registerForm.style.display="none"
+}
+
+
+/* API CONFIG */
+
+const API=(function(){
+
+const proto=location.protocol
+const host=location.hostname
+
+if(proto==='file:'||!host){
+return 'http://127.0.0.1:5000'
+}
+
+if(host==='127.0.0.1'||host==='localhost'){
+return 'http://127.0.0.1:5000'
+}
+
+return `${location.protocol}//${host}:5000`
+
+})()
+
+
+/* REGISTER */
+
+async function registerUser(){
+
+const name=regName.value.trim()
+const email=regEmail.value.trim()
+const password=regPass.value.trim()
+const role=regRole.value
+
+const msg=regMsg
+
+if(!name||!email||!password){
+msg.innerHTML='<div class="alert alert-warning">Fill all fields</div>'
+return
+}
+
+try{
+
+const res=await fetch(API+"/api/register",{
+method:"POST",
+headers:{"Content-Type":"application/json"},
+body:JSON.stringify({name,email,password,role})
+})
+
+const data=await res.json()
+
+if(data.success){
+
+msg.innerHTML='<div class="alert alert-success">Registration successful</div>'
+setTimeout(()=>showLogin(),900)
+
+}else{
+
+msg.innerHTML='<div class="alert alert-danger">'+data.error+'</div>'
+
+}
+
+}catch{
+
+msg.innerHTML='<div class="alert alert-danger">Server not connected</div>'
+
+}
+
+}
+
+
+/* LOGIN */
+
+async function loginUser(){
+
+const email=loginEmail.value.trim()
+const password=loginPass.value.trim()
+const role=loginRole.value
+
+const msg=loginMsg
+
+if(!email||!password){
+msg.innerHTML='<div class="alert alert-warning">Enter email and password</div>'
+return
+}
+
+try{
+
+const res=await fetch(API+"/api/login",{
+method:"POST",
+headers:{"Content-Type":"application/json"},
+body:JSON.stringify({email,password,role})
+})
+
+const data=await res.json()
+
+if(data.success){
+
+localStorage.setItem("user",JSON.stringify(data.user))
+localStorage.setItem("userEmail",data.user.email)
+localStorage.setItem("userId",data.user.id)
+localStorage.setItem("userRole",data.user.role)
+
+msg.innerHTML='<div class="alert alert-success">Login success</div>'
+
+setTimeout(()=>{
+
+if(data.user.role==="admin"){
+window.location="admin-dashboard.html"
+}else{
+window.location="patient-dashboard.html"
+}
+
+},700)
+
+}else{
+
+msg.innerHTML='<div class="alert alert-danger">'+data.error+'</div>'
+
+}
+
+}catch{
+
+msg.innerHTML='<div class="alert alert-danger">Server not connected</div>'
+
+}
+
+}
+
+</script>
+
+<script src="assets/js/vendor/bootstrap.min.js"></script>
+
+</body>
+</html>

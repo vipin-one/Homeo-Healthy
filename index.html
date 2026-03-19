@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Healthy Homeo – Natural Homeopathy Care</title>
+
+<link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Healthy Homeo – Natural Homeopathy Care</title>
+
+<link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* GLOBAL */
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:#ffffff;
+color:#1e293b;
+overflow-x:hidden;
+line-height:1.6;
+}
+
+/* NAVBAR */
+
+.header{
+position:sticky;
+top:0;
+z-index:1000;
+background:white;
+border-bottom:1px solid #eee;
+height:80px;
+display:flex;
+align-items:center;
+box-shadow:0 4px 15px rgba(0,0,0,.04);
+}
+
+.navbar{
+padding:0;
+}
+
+.navbar-brand{
+display:flex;
+align-items:center;
+}
+
+/* LOGO */
+
+.brand-logo{
+height:130px;
+width:300px;
+object-fit:contain;
+}
+
+/* NAV LINKS */
+
+.navbar-nav .nav-link{
+color:#374151 !important;
+font-weight:500;
+margin-left:14px;
+transition:.2s;
+}
+
+.navbar-nav .nav-link:hover{
+color:#b296df !important;
+}
+
+/* BUTTON */
+
+.btn-gradient{
+background:linear-gradient(90deg,#6366f1,#8b5cf6);
+border:none;
+border-radius:30px;
+padding:10px 24px;
+font-weight:600;
+color:white;
+box-shadow:0 10px 20px rgba(0,0,0,.1);
+}
+
+/* HERO */
+
+.hero{
+padding:110px 0 80px;
+}
+
+.hero-title{
+font-size:56px;
+font-weight:700;
+line-height:1.2;
+margin-bottom:15px;
+}
+
+.hero-highlight{
+color:#d999e6;
+}
+
+.hero-sub{
+font-size:18px;
+margin-top:10px;
+color:#6b7280;
+max-width:520px;
+}
+
+.hero-actions{
+margin-top:30px;
+}
+
+.hero-actions a{
+margin-right:12px;
+}
+
+.hero-image{
+position:relative;
+text-align:center;
+}
+
+.hero-image img{
+width:415px;
+max-width:100%;
+z-index:2;
+position:relative;
+border-radius:20px;
+}
+
+.hero-bg{
+position:absolute;
+width:420px;
+height:420px;
+background:linear-gradient(45deg,#e6a3ec,#c73a9d);
+border-radius:50%;
+top:-40px;
+left:50%;
+transform:translateX(-50%);
+opacity:.15;
+}
+
+/* FULL WIDTH VIDEO BANNER */
+
+.full-banner{
+position:relative;
+width:100%;
+height:420px;
+overflow:hidden;
+}
+
+.full-banner video{
+width:100%;
+height:100%;
+object-fit:cover;
+display:block;
+}
+
+/* WEIGHT LOSS BANNER */
+
+.weighloss-banner{
+position:relative;
+width:100%;
+height:520px;
+overflow:hidden;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.weighloss-banner img{
+width:100%;
+height:100%;
+object-fit:cover;
+display:block;
+}
+
+/* DARK OVERLAY */
+
+.weighloss-banner::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.55));
+z-index:1;
+}
+
+/* Banner overlay */
+
+.banner-overlay{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+text-align:center;
+max-width:700px;
+padding:20px;
+z-index:2;
+}
+
+/* Banner title */
+
+.banner-overlay h2{
+font-size:52px;
+font-weight:700;
+margin-bottom:14px;
+color:#ffffff;
+text-shadow:0 4px 15px rgba(0,0,0,0.5);
+}
+
+/* Banner text */
+
+.banner-overlay p{
+font-size:20px;
+margin-bottom:25px;
+color:#f1f5f9;
+text-shadow:0 3px 10px rgba(0,0,0,0.5);
+}
+
+/* SECTION */
+
+.section{
+padding:90px 0;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:60px;
+font-weight:700;
+font-size:34px;
+}
+
+/* CARDS */
+
+.feature-card{
+background:white;
+border-radius:18px;
+padding:35px;
+border:1px solid #eee;
+transition:.3s;
+height:100%;
+box-shadow:0 10px 25px rgba(0,0,0,.05);
+}
+
+.feature-card:hover{
+transform:translateY(-8px);
+box-shadow:0 25px 45px rgba(0,0,0,.1);
+}
+
+.feature-card h4{
+margin-bottom:16px;
+font-weight:600;
+color:#4c1d95;
+}
+
+.feature-card ul{
+padding-left:20px;
+margin:0;
+}
+
+.feature-card li{
+margin-bottom:8px;
+font-size:14px;
+color:#555;
+}
+
+/* FOOTER */
+
+.footer{
+background:#111;
+color:#ddd;
+padding:35px 0;
+text-align:center;
+margin-top:80px;
+}
+
+/* MOBILE */
+
+@media(max-width:992px){
+
+.hero{
+text-align:center;
+}
+
+.hero-image{
+margin-top:40px;
+}
+
+.hero-image img{
+width:280px;
+}
+
+.hero-title{
+font-size:38px;
+}
+
+.banner-overlay h2{
+font-size:32px;
+}
+
+.weighloss-banner{
+height:380px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg header">
+
+<div class="container">
+
+
+<a class="navbar-brand fw-bold" href="index.html">
+🩺 Healthy Homeo
+</a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+☰
+</button>
+
+<div class="collapse navbar-collapse" id="navMenu">
+
+<ul class="navbar-nav ms-auto align-items-lg-center">
+
+<li class="nav-item">
+<a class="nav-link" href="#">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#benefits">Benefits</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#services">Services</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#documentation">Documentation</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="patient-dashboard.html">Patient</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="admin-dashboard.html">Admin</a>
+</li>
+
+<li class="nav-item ms-lg-3">
+<a href="login.html" class="btn btn-gradient btn-sm">
+Login / Register
+</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+
+<h1 class="hero-title">
+Modern <span class="hero-highlight">Homeopathy Care</span><br>
+Powered By AI
+</h1>
+
+<p class="hero-sub">
+Experience safe, natural and personalized treatment supported by
+modern technology and professional homeopathic expertise.
+</p>
+
+<div class="hero-actions">
+
+<a href="login.html" class="btn btn-gradient btn-lg">
+Get Started
+</a>
+
+<a href="patient-dashboard.html" class="btn btn-outline-dark btn-lg">
+Patient Portal
+</a>
+
+</div>
+
+</div>
+
+<div class="col-lg-6 hero-image">
+
+<div class="hero-bg"></div>
+
+<img src="assets/images/profile/kirti.png">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- VIDEO BANNER -->
+
+<section class="full-banner">
+
+<video autoplay muted loop playsinline>
+<source src="assets/video/Homeo.mp4" type="video/mp4">
+</video>
+
+<div class="banner-overlay"></div>
+
+</section>
+
+<br>
+
+<!-- WEIGHT LOSS BANNER -->
+
+<section class="weighloss-banner">
+
+<img src="assets/images/banner/weightloss.png" alt="Weight Loss Banner">
+
+<div class="banner-overlay">
+
+<h2>Natural Weight Loss with Homeopathy</h2>
+
+<p>Lose weight safely and naturally without chemicals</p>
+
+<a href="login.html" class="btn btn-gradient btn-lg">
+Start Weight Loss Program
+</a>
+
+</div>
+
+</section>
+
+<!-- BENEFITS -->
+
+<section id="benefits" class="section">
+
+<div class="container">
+
+<h2 class="section-title">Natural Treatment</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="feature-card">
+<h4>Allergies, Skin and Sensitivities</h4>
+<ul>
+<li>A Guide to Homeopathic Prescribing in Allergy</li>
+<li>Acute Skin Conditions with Homeopathy</li>
+<li>Homeopathy for Hay Fever</li>
+<li>Homeopathic Skin Solutions for Teens</li>
+<li>MCAS & Homeopathy – A Gentle Approach</li>
+<li>Homeopathy & Psoriasis – Healing the Root Cause</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-card">
+<h4>Sleep & Stress Management</h4>
+<ul>
+<li>Adrenal Fatigue and Homeopathy</li>
+<li>Breaking Free from Anxiety</li>
+<li>Embracing Calm with Homeopathy</li>
+<li>From Frazzled to Focus</li>
+<li>Sleep Naturally with Homeopathy</li>
+<li>Hope & Homeopathy for Better Sleep</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-card">
+<h4>Pregnancy & Fertility</h4>
+<ul>
+<li>A Homeopathic Guide to Fertility</li>
+<li>Support for Natural Conception</li>
+<li>Hormonal Balance for Improved Fertility</li>
+<li>Care for Irregular Periods and Ovulation Issues</li>
+<li>Homeopathy During Pregnancy</li>
+<li>Support for Morning Sickness and Pregnancy Discomfort</li>
+<li>Emotional and Hormonal Balance During Pregnancy</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-card">
+<h4>Eyes, Ears and Teeth</h4>
+<ul>
+<li>Natural Approach to Otoscopy</li>
+<li>Homeopathy for Eyes and Vision</li>
+<li>Hay Fever Relief</li>
+<li>Homeopathy for Dental Surgery</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-card">
+<h4>Immune System & Infection</h4>
+<ul>
+<li>Chicken Pox and Measles</li>
+<li>Fever: Nature’s Healing Flame</li>
+<li>Cough and Homeopathy – The Gentle Breath</li>
+<li>Flu & Cold Season with Homeopathy</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-card">
+<h4>PCOD, PCOS & PCOM</h4>
+<ul>
+<li>Regulation of Irregular Menstrual Cycles</li>
+<li>Management of Hormonal Imbalance</li>
+<li>Support for Ovarian Cysts and Fertility Health</li>
+<li>Control of Acne, Weight Gain and Hair Fall</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-card">
+<h4>Paralysis</h4>
+<ul>
+<li>Homeopathic Support for Nerve Regeneration</li>
+<li>Management of Stroke-related Paralysis</li>
+<li>Improving Muscle Movement and Coordination</li>
+<li>Care for Facial Paralysis and Nerve Weakness</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-card">
+<h4>Diabetes</h4>
+<ul>
+<li>Natural Support for Blood Sugar Control</li>
+<li>Management of Diabetes-related Fatigue</li>
+<li>Improvement in Metabolism and Insulin Balance</li>
+<li>Support for Preventing Diabetic Complications</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-card">
+<h4>Thyroid Disorders</h4>
+<ul>
+<li>Balancing Thyroid Hormone Levels</li>
+<li>Management of Hypothyroidism and Hyperthyroidism</li>
+<li>Relief from Fatigue, Weight Gain and Hair Fall</li>
+<li>Support for Metabolic and Hormonal Health</li>
+</ul>
+</div>
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services" class="section">
+
+<div class="container">
+
+<h2 class="section-title">Our Services</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="feature-card">
+<h4>Online Consultation</h4>
+<p>Connect with experienced homeopathic doctors from anywhere.</p>
+<ul>
+<li>Video & chat consultation</li>
+<li>Personalized treatment plans</li>
+<li>Secure patient communication</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-card">
+<h4>AI Symptom Analysis</h4>
+<p>Advanced AI helps analyze symptoms and suggest possible remedies.</p>
+<ul>
+<li>Smart symptom checker</li>
+<li>Instant preliminary insights</li>
+<li>AI-powered recommendations</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-card">
+<h4>Skin Problem Detection</h4>
+<p>Upload skin images and receive AI-supported analysis.</p>
+<ul>
+<li>Image-based detection</li>
+<li>Early skin condition insights</li>
+<li>Recommended homeopathic care</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-card">
+<h4>Appointment Booking</h4>
+<p>Schedule consultations with certified homeopathy specialists.</p>
+<ul>
+<li>Easy online booking</li>
+<li>Doctor availability tracking</li>
+<li>Automated reminders</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-card">
+<h4>Remedy Recommendations</h4>
+<p>Discover homeopathic medicines based on symptoms and history.</p>
+<ul>
+<li>Personalized remedy suggestions</li>
+<li>Safe dosage guidelines</li>
+<li>Professional treatment support</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-card">
+<h4>Patient Health Records</h4>
+<p>Maintain a secure digital record of treatments and consultations.</p>
+<ul>
+<li>Access medical history anytime</li>
+<li>Prescription tracking</li>
+<li>Secure patient data storage</li>
+</ul>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- DOCUMENTATION -->
+
+<section id="documentation" class="section">
+
+<div class="container">
+
+<h2 class="section-title">Documentation</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="feature-card">
+<h4>How to Take Homeopathic Medicine</h4>
+<ul>
+<li>Take medicine 15–30 minutes before or after food</li>
+<li>Avoid coffee and strong smells</li>
+<li>Do not touch pellets with hands</li>
+<li>Let medicine dissolve under tongue</li>
+<li>Avoid raw garlic and onions </li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-card">
+<h4>Understanding Potency</h4>
+<ul>
+<li>6C – Low potency</li>
+<li>30C – Common potency</li>
+<li>200C – Higher potency</li>
+<li>1M – Deep acting remedy</li>
+<li>Use potency advised by practitioner</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-card">
+<h4>Homeopathic Aggravation</h4>
+<ul>
+<li>Temporary increase in symptoms</li>
+<li>Shows medicine is acting</li>
+<li>Usually short duration</li>
+<li>Followed by improvement</li>
+<li>Consult doctor if severe</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-card">
+<h4>Side Effects & Safety</h4>
+<ul>
+<li>Highly diluted medicines</li>
+<li>Safe for children and elderly</li>
+<li>Rare mild detox reactions</li>
+<li>Natural healing support</li>
+<li>Consult practitioner for serious illness</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-card">
+<h4>Homeopathic Dosage Guide</h4>
+<ul>
+<li>Follow dosage recommended by practitioner</li>
+<li>Acute conditions may need frequent doses</li>
+<li>Chronic diseases require spaced doses</li>
+<li>Do not repeat medicine unnecessarily</li>
+<li>Stop medicine once improvement begins</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-card">
+<h4>Medicine Storage Guidelines</h4>
+<ul>
+<li>Keep medicines away from sunlight</li>
+<li>Store in a cool and dry place</li>
+<li>Avoid strong odors near remedies</li>
+<li>Keep bottles tightly closed</li>
+<li>Store away from electronic radiation</li>
+</ul>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer class="footer">
+<div class="container">
+© 2026 • Natural Homeopathy Care
+</div>
+</footer>
+
+<script src="assets/js/vendor/bootstrap.min.js"></script>
+
+</body>
+</html>

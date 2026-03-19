@@ -1,0 +1,1056 @@
+2026-02-18T17:46:20+01:00 | raw_input | {"message":"hi"}
+2026-02-18T17:46:22+01:00 | api_response_raw | {
+  "error": {
+    "code": 404,
+    "message": "models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",
+    "status": "NOT_FOUND"
+  }
+}
+
+2026-02-18T17:46:22+01:00 | api_error | models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-18T17:48:47+01:00 | raw_input | {"message":"hi"}
+2026-02-18T17:48:48+01:00 | api_response_raw | {
+  "error": {
+    "code": 404,
+    "message": "models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",
+    "status": "NOT_FOUND"
+  }
+}
+
+2026-02-18T17:48:48+01:00 | api_error | models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-18T17:50:48+01:00 | raw_input | {"message":"hi"}
+2026-02-18T17:50:49+01:00 | api_response_raw | {
+  "error": {
+    "code": 404,
+    "message": "models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",
+    "status": "NOT_FOUND"
+  }
+}
+
+2026-02-18T17:50:49+01:00 | api_error | models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-18T17:50:49+01:00 | list_models_raw | {
+  "models": [
+    {
+      "name": "models/gemini-2.5-flash",
+      "version": "001",
+      "displayName": "Gemini 2.5 Flash",
+      "description": "Stable version of Gemini 2.5 Flash, our mid-size multimodal model that supports up to 1 million tokens, released in June of 2025.",
+      "inputTokenLimit": 1048576,
+      "outputTokenLimit": 65536,
+      "supportedGenerationMethods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ],
+      "temperature": 1,
+      "topP": 0.95,
+      "topK": 64,
+      "maxTemperature": 2,
+      "thinking": true
+    },
+    {
+      "name": "models/gemini-2.5-pro",
+      "version": "2.5",
+      "displayName": "Gemini 2.5 Pro",
+      "description": "Stable release (June 17th, 2025) of Gemini 2.5 Pro",
+      "inputTokenLimit": 1048576,
+      "outputTokenLimit": 65536,
+      "supportedGenerationMethods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ],
+      "temperature": 1,
+      "topP": 0.95,
+      "topK": 64,
+      "maxTemperature": 2,
+      "thinking": true
+    },
+    {
+      "name": "models/gemini-2.0-flash",
+      "version": "2.0",
+      "displayName": "Gemini 2.0 Flash",
+      "description": "Gemini 2.0 Flash",
+      "inputTokenLimit": 1048576,
+      "outputTokenLimit": 8192,
+      "supportedGenerationMethods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ],
+      "temperature": 1,
+      "topP": 0.95,
+      "topK": 40,
+      "maxTemperature": 2
+    },
+    {
+      "name": "models/gemini-2.0-flash-001",
+      "version": "2.0",
+      "displayName": "Gemini 2.0 Flash 001",
+      "description": "Stable version of Gemini 2.0 Flash, our fast and versatile multimodal model for scaling across diverse tasks, released in January of 2025.",
+      "inputTokenLimit": 1048576,
+      "outputTokenLimit": 8192,
+      "supportedGenerationMethods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ],
+      "temperature": 1,
+      "topP": 0.95,
+      "topK": 40,
+      "maxTemperature": 2
+    },
+    {
+      "name": "models/gemini-2.0-flash-lite-001",
+      "version": "2.0",
+      "displayName": "Gemini 2.0 Flash-Lite 001",
+      "description": "Stable version of Gemini 2.0 Flash-Lite",
+      "inputTokenLimit": 1048576,
+      "outputTokenLimit": 8192,
+      "supportedGenerationMethods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ],
+      "temperature": 1,
+      "topP": 0.95,
+      "topK": 40,
+      "maxTemperature": 2
+    },
+    {
+      "name": "models/gemini-2.0-flash-lite",
+      "version": "2.0",
+      "displayName": "Gemini 2.0 Flash-Lite",
+      "description": "Gemini 2.0 Flash-Lite",
+      "inputTokenLimit": 1048576,
+      "outputTokenLimit": 8192,
+      "supportedGenerationMethods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ],
+      "temperature": 1,
+      "topP": 0.95,
+      "topK": 40,
+      "maxTemperature": 2
+    },
+    {
+      "name": "models/gemini-2.5-flash-lite",
+      "version": "001",
+      "displayName": "Gemini 2.5 Flash-Lite",
+      "description": "Stable version of Gemini 2.5 Flash-Lite, released in July of 2025",
+      "inputTokenLimit": 1048576,
+      "outputTokenLimit": 65536,
+      "supportedGenerationMethods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ],
+      "temperature": 1,
+      "topP": 0.95,
+      "topK": 64,
+      "maxTemperature": 2,
+      "thinking": true
+    }
+  ]
+}
+
+2026-02-18T17:52:20+01:00 | raw_input | {"message":"Hi"}
+2026-02-18T17:52:23+01:00 | api_response_raw | {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Hello! I'm your assistant for The Chronicle Factory. How can I help you today?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 17,
+    "candidatesTokenCount": 19,
+    "totalTokenCount": 209,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 17
+      }
+    ],
+    "thoughtsTokenCount": 173
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "Re6VadaTGv-jjuMP-oeT-AI"
+}
+
+2026-02-18T17:52:31+01:00 | raw_input | {"message":"How are you ?"}
+2026-02-18T17:52:33+01:00 | api_response_raw | {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "I am functioning well and ready to assist you.\n\nHow can I help you today with The Chronicle Factory website?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 20,
+    "candidatesTokenCount": 23,
+    "totalTokenCount": 161,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 20
+      }
+    ],
+    "thoughtsTokenCount": 118
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "T-6VaZLbO9_KjuMPrrGJyQc"
+}
+
+2026-02-18T17:52:55+01:00 | raw_input | {"message":"2+4 ="}
+2026-02-18T17:52:56+01:00 | api_response_raw | {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "6"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 21,
+    "candidatesTokenCount": 1,
+    "totalTokenCount": 70,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 21
+      }
+    ],
+    "thoughtsTokenCount": 48
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "Z-6VaZLqGuWv4-EPtuP5kAM"
+}
+
+2026-02-18T17:55:39+01:00 | raw_input | {"message":"kaha se ho ?"}
+2026-02-18T17:55:43+01:00 | api_response_raw | {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "As an AI assistant for The Chronicle Factory, I don't have a physical origin or a specific location like a person does. I am a large language model, designed to assist you with information and tasks related to The Chronicle Factory."
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 20,
+    "candidatesTokenCount": 47,
+    "totalTokenCount": 411,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 20
+      }
+    ],
+    "thoughtsTokenCount": 344
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "DO-VafbDGp2bjuMPgKfviQs"
+}
+
+2026-02-18T17:55:58+01:00 | raw_input | {"message":"Kya karte ho ?"}
+2026-02-18T17:56:03+01:00 | api_response_raw | {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "नमस्ते! The Chronicle Factory में हम कहानियों, आलेखों और अन्य रचनात्मक सामग्री को विकसित करने, उन्हें बेहतर बनाने और पाठकों तक पहुँचाने का काम करते हैं।\n\nमैं यहाँ एक सहायक के रूप में आपके प्रश्नों का उत्तर देने और आपको हमारी सेवाओं के बारे में जानकारी प्रदान करने के लिए हूँ। बताइए मैं आपकी कैसे सहायता कर सकता हूँ?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 20,
+    "candidatesTokenCount": 71,
+    "totalTokenCount": 1018,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 20
+      }
+    ],
+    "thoughtsTokenCount": 927
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "Hu-VaamkH-3n4-EP4s2GAQ"
+}
+
+2026-02-18T17:58:17+01:00 | raw_input | {"message":"How are you ?"}
+2026-02-18T17:58:20+01:00 | api_response_raw | {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "I am operating at full capacity and ready to assist you. Thank you for asking!\n\nHow may I help you today with The Chronicle Factory website?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 20,
+    "candidatesTokenCount": 30,
+    "totalTokenCount": 411,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 20
+      }
+    ],
+    "thoughtsTokenCount": 361
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "qe-VaZDII6Kk4-EPvMKOsAk"
+}
+
+2026-02-18T17:59:06+01:00 | raw_input | {"message":"hi"}
+2026-02-18T17:59:08+01:00 | api_response_raw | {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Hello! I'm an assistant for The Chronicle Factory website. How can I help you today?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 17,
+    "candidatesTokenCount": 20,
+    "totalTokenCount": 172,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 17
+      }
+    ],
+    "thoughtsTokenCount": 135
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "2u-VadTDIfjFjuMPj43L8Ac"
+}
+
+2026-02-18T18:09:49+01:00 | raw_input | {"message":"hi"}
+2026-02-18T18:09:53+01:00 | api_response_raw | {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Hello! Welcome to The Chronicle Factory.\n\nHow can I assist you today?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 17,
+    "candidatesTokenCount": 16,
+    "totalTokenCount": 201,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 17
+      }
+    ],
+    "thoughtsTokenCount": 168
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "X_KVaayaCKOojuMPy_WW6Ac"
+}
+
+2026-02-18T18:10:59+01:00 | raw_input | {"message":"hi"}
+2026-02-18T18:11:01+01:00 | api_response_raw | {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Hello! I'm an assistant for The Chronicle Factory website. How may I help you today?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 17,
+    "candidatesTokenCount": 20,
+    "totalTokenCount": 183,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 17
+      }
+    ],
+    "thoughtsTokenCount": 146
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "pPKVaZyKA_jFjuMPj43L8Ac"
+}
+
+2026-02-18T18:11:27+01:00 | raw_input | {"message":"Where is Somaiya Vidhyavihar University ?"}
+2026-02-18T18:11:29+01:00 | api_response_raw | {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Somaiya Vidyavihar University is located in **Mumbai, Maharashtra, India**.\n\nMore specifically, it is situated in:\n\n**Vidyavihar, Mumbai, Maharashtra 400077, India**"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 26,
+    "candidatesTokenCount": 45,
+    "totalTokenCount": 203,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 26
+      }
+    ],
+    "thoughtsTokenCount": 132
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "wPKVaZaFCMWBg8UP_Meg8As"
+}
+
+2026-02-18T18:13:32+01:00 | raw_input | {"message":"hi"}
+2026-02-18T18:13:34+01:00 | api_response_raw | {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Hello! I'm an assistant for The Chronicle Factory website. How can I help you today?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 17,
+    "candidatesTokenCount": 20,
+    "totalTokenCount": 182,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 17
+      }
+    ],
+    "thoughtsTokenCount": 145
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "PPOVaYDdN8_Q4-EP0YLkCQ"
+}
+
+2026-02-18T18:17:31+01:00 | raw_input | {"message":"hi"}
+2026-02-18T18:17:35+01:00 | api_response_raw | {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Hello! I'm your assistant for The Chronicle Factory website.\n\nHow can I help you today?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 17,
+    "candidatesTokenCount": 21,
+    "totalTokenCount": 311,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 17
+      }
+    ],
+    "thoughtsTokenCount": 273
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "LPSVaa3GDtKxjuMPsd6i0AM"
+}
+
+2026-02-18T18:17:41+01:00 | raw_input | {"message":"how are you ?"}
+2026-02-18T18:17:46+01:00 | api_response_raw | {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "I am functioning perfectly, thank you for asking.\n\nHow may I assist you with The Chronicle Factory today?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 20,
+    "candidatesTokenCount": 22,
+    "totalTokenCount": 173,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 20
+      }
+    ],
+    "thoughtsTokenCount": 131
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "NfSVaeTdNMLR4-EPnJSOkQg"
+}
+
+2026-02-18T18:18:53+01:00 | raw_input | {"message":"Give me name of Indian Rivers"}
+2026-02-18T18:18:56+01:00 | api_response_raw | {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Certainly, here is a list of some of the major and well-known rivers in India:\n\n*   **Ganges (Ganga)**\n*   **Yamuna**\n*   **Brahmaputra**\n*   **Indus** (and its major Indian tributaries like Jhelum, Chenab, Ravi, Beas, Sutlej)\n*   **Godavari**\n*   **Krishna**\n*   **Kaveri (Cauvery)**\n*   **Narmada**\n*   **Tapi (Tapti)**\n*   **Mahanadi**\n*   **Sabarmati**\n*   **Chambal**\n\nThese rivers play a vital role in India's geography, culture, economy, and ecology."
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 22,
+    "candidatesTokenCount": 160,
+    "totalTokenCount": 415,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 22
+      }
+    ],
+    "thoughtsTokenCount": 233
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "ffSVacCaKPibg8UPldHACQ"
+}
+
+2026-02-18T18:36:03+01:00 | raw_input | {"message":"hi"}
+2026-02-18T18:36:06+01:00 | api_response_raw | {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Hello! I'm an assistant for The Chronicle Factory website. How can I help you today?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 17,
+    "candidatesTokenCount": 20,
+    "totalTokenCount": 286,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 17
+      }
+    ],
+    "thoughtsTokenCount": 249
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "hPiVac7hCvasjuMPyryjuQw"
+}
+
+2026-02-18T18:36:12+01:00 | raw_input | {"message":"how are you ?"}
+2026-02-18T18:36:14+01:00 | api_response_raw | {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "As an AI, I don't experience feelings or well-being in the way humans do, but I'm ready and operational to assist you!\n\nHow can I help you today regarding The Chronicle Factory?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 20,
+    "candidatesTokenCount": 43,
+    "totalTokenCount": 179,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 20
+      }
+    ],
+    "thoughtsTokenCount": 116
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "jfiVacT8Bv-jjuMP-oeT-AI"
+}
+
+2026-02-18T18:36:27+01:00 | raw_input | {"message":"ok"}
+2026-02-18T18:36:32+01:00 | api_response_raw | {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Understood. Thanks for confirming!\n\nHow may I assist you with The Chronicle Factory today? Feel free to tell me what you're looking for, whether it's information about our services, a specific project, or something else."
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 17,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 779,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 17
+      }
+    ],
+    "thoughtsTokenCount": 714
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "m_iVabnEMuuajuMPjurk4Ak"
+}
+
+2026-02-18T18:39:26+01:00 | raw_input | {"message":"hi"}
+2026-02-18T18:39:29+01:00 | api_response_raw | {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Hello! I'm your assistant for The Chronicle Factory website. How can I help you today?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 17,
+    "candidatesTokenCount": 20,
+    "totalTokenCount": 247,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 17
+      }
+    ],
+    "thoughtsTokenCount": 210
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "TvmVac6bNv-jjuMP-oeT-AI"
+}
+
+2026-02-18T18:39:30+01:00 | raw_input | {"message":"hi"}
+2026-02-18T18:39:32+01:00 | api_response_raw | {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Hello!\n\nI'm your assistant for The Chronicle Factory. How may I help you today?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 17,
+    "candidatesTokenCount": 20,
+    "totalTokenCount": 168,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 17
+      }
+    ],
+    "thoughtsTokenCount": 131
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "UvmVabieIurKjuMPjLbluQk"
+}
+
+2026-02-18T18:39:33+01:00 | raw_input | {"message":"hi"}
+2026-02-18T18:39:35+01:00 | api_response_raw | {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Hello! Welcome to The Chronicle Factory. I'm here to assist you. How can I help you today?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 17,
+    "candidatesTokenCount": 23,
+    "totalTokenCount": 272,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 17
+      }
+    ],
+    "thoughtsTokenCount": 232
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "VfmVadS3FvasjuMPyryjuQw"
+}
+
+2026-02-18T18:39:36+01:00 | raw_input | {"message":"hi"}
+2026-02-18T18:39:37+01:00 | api_response_raw | {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\nPlease retry in 23.169827696s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "model": "gemini-2.5-flash",
+              "location": "global"
+            },
+            "quotaValue": "20"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "23s"
+      }
+    ]
+  }
+}
+
+2026-02-18T18:39:37+01:00 | api_error | You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 23.169827696s.
+2026-02-18T18:39:53+01:00 | raw_input | {"message":"hi"}
+2026-02-18T18:39:57+01:00 | api_response_raw | {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Hello! I'm an assistant for The Chronicle Factory website. How can I help you today?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 17,
+    "candidatesTokenCount": 20,
+    "totalTokenCount": 461,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 17
+      }
+    ],
+    "thoughtsTokenCount": 424
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "afmVab7xNtn6juMPkvfkgAM"
+}
+
+2026-02-18T18:40:05+01:00 | raw_input | {"message":"how are you ?"}
+2026-02-18T18:40:05+01:00 | api_response_raw | {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\nPlease retry in 54.426283932s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.5-flash"
+            },
+            "quotaValue": "20"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "54s"
+      }
+    ]
+  }
+}
+
+2026-02-18T18:40:05+01:00 | api_error | You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 54.426283932s.
+2026-02-18T19:06:14+01:00 | raw_input | {"message":"Tell me about your Company"}
+2026-02-18T19:06:23+01:00 | raw_input | {"message":"where is it ?"}
+2026-02-18T19:06:24+01:00 | api_response_raw | {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\nPlease retry in 36.117063093s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.5-flash"
+            },
+            "quotaValue": "20"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "36s"
+      }
+    ]
+  }
+}
+
+2026-02-18T19:06:24+01:00 | api_error | You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 36.117063093s.
+2026-02-20T02:45:10+01:00 | raw_input | {"message":"hi how are you ?"}
+2026-02-20T02:45:12+01:00 | api_response_raw | {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Hello! I'm doing well, thank you.\n\nHow may I assist you with The Chronicle Factory today?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 21,
+    "candidatesTokenCount": 23,
+    "totalTokenCount": 161,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 21
+      }
+    ],
+    "thoughtsTokenCount": 117
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "pryXaZbsJqSV4-EPptu88AM"
+}
+
+2026-02-20T02:45:34+01:00 | raw_input | {"message":"Can u suggest me best company for IT"}
+2026-02-20T02:45:42+01:00 | api_response_raw | {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "To provide a meaningful suggestion for the 'best company,' I'll need a bit more information about what you're looking for. The 'best' company is highly subjective and depends entirely on your specific needs, goals, and constraints.\n\nCould you please elaborate on:\n\n*   **What kind of services or solutions are you seeking?** (e.g., software development, IT consulting, digital transformation, marketing, web design, etc.)\n*   **What industry are you in?**\n*   **What are your primary goals or challenges you're trying to address?**\n*   **What is your approximate budget and timeline?**\n*   **Are there any specific technologies or expertise you're looking for?**\n\nOnce I have a clearer understanding of your requirements, I can offer more relevant guidance or help you articulate your needs so you can find the right partner."
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 24,
+    "candidatesTokenCount": 183,
+    "totalTokenCount": 1336,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 24
+      }
+    ],
+    "thoughtsTokenCount": 1129
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "vryXabWtJMCy4-EP-OSdiQQ"
+}
+
+2026-02-20T04:57:19+01:00 | raw_input | {"message":"hi"}
+2026-02-20T04:57:21+01:00 | api_response_raw | {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Hello! I'm your assistant for The Chronicle Factory. How can I help you today?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 17,
+    "candidatesTokenCount": 19,
+    "totalTokenCount": 285,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 17
+      }
+    ],
+    "thoughtsTokenCount": 249
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "n9uXaYaCJJm2juMP4bSB-QM"
+}
+

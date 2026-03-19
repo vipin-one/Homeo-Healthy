@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Patient Dashboard – Healthy Homeo</title>
+
+<link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:#f9fafb;
+color:#1e293b;
+min-height:100vh;
+}
+
+/* NAVBAR */
+
+.header{
+position:sticky;
+top:0;
+z-index:1000;
+background:#ffffff;
+border-bottom:1px solid #e5e7eb;
+height:80px;
+display:flex;
+align-items:center;
+}
+
+.navbar-nav .nav-link{
+color:#374151 !important;
+font-weight:500;
+margin-left:10px;
+}
+
+.navbar-nav .nav-link:hover{
+color:#6366f1 !important;
+}
+
+.btn-gradient{
+background:linear-gradient(90deg,#6366f1,#8b5cf6);
+border:none;
+border-radius:30px;
+padding:8px 20px;
+font-weight:600;
+color:white;
+}
+
+/* DASHBOARD */
+
+.dashboard{
+padding:50px 20px;
+}
+
+/* CARD */
+
+.card-dark{
+background:#ffffff;
+color:#111;
+border-radius:16px;
+padding:24px;
+border:1px solid #e5e7eb;
+box-shadow:0 8px 25px rgba(0,0,0,.05);
+}
+
+/* TABLE */
+
+.table thead th{
+background:#f3f4f6;
+font-weight:600;
+}
+
+.table tbody tr:hover{
+background:#f9fafb;
+}
+
+/* STATUS */
+
+.status-approved{color:#16a34a;font-weight:600;}
+.status-pending{color:#f59e0b;font-weight:600;}
+.status-rejected{color:#ef4444;font-weight:600;}
+
+/* INPUT */
+
+.form-control{
+border-radius:10px;
+border:1px solid #e5e7eb;
+}
+
+/* LOADER */
+
+.loader{
+width:24px;
+height:24px;
+border:3px solid #ddd;
+border-top:3px solid #6366f1;
+border-radius:50%;
+animation:spin 1s linear infinite;
+margin:auto;
+}
+
+@keyframes spin{
+to{transform:rotate(360deg);}
+}
+
+/* RESULT */
+
+.result-box{
+background:#f8fafc;
+border-left:5px solid #6366f1;
+border-radius:10px;
+padding:15px;
+margin-top:10px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+color:#111;
+}
+
+.result-title{
+font-weight:600;
+margin-bottom:8px;
+}
+
+.result-value{
+font-size:15px;
+margin-bottom:4px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg header">
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="index.html">
+🩺 Healthy Homeo
+</a>
+
+<button class="navbar-toggler bg-light" data-bs-toggle="collapse" data-bs-target="#navMenu">
+☰
+</button>
+
+<div class="collapse navbar-collapse" id="navMenu">
+
+<ul class="navbar-nav ms-auto align-items-lg-center">
+
+<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="index.html#benefits">Benefits</a></li>
+<li class="nav-item"><a class="nav-link" href="index.html#services">Services</a></li>
+<li class="nav-item"><a class="nav-link" href="index.html#documentation">Documentation</a></li>
+<li class="nav-item"><a class="nav-link active" href="patient-dashboard.html">Patient</a></li>
+<li class="nav-item"><a class="nav-link" href="admin-dashboard.html">Admin</a></li>
+
+<li class="nav-item ms-lg-3">
+<a href="login.html" class="btn btn-gradient btn-sm">Logout</a>
+</li>
+
+</ul>
+
+</div>
+</div>
+</nav>
+
+
+<div class="dashboard container">
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+<h3 class="fw-semibold">Patient Dashboard</h3>
+<button class="btn btn-gradient btn-sm" onclick="loadAppointments()">Refresh</button>
+</div>
+
+
+<!-- BOOK APPOINTMENT -->
+
+<div class="card-dark mb-4">
+
+<h5 class="mb-3">Book Appointment</h5>
+
+<div class="row g-3">
+
+<div class="col-md-6">
+<input id="pName" class="form-control" placeholder="Full Name">
+</div>
+
+<div class="col-md-6">
+<input id="pEmail" class="form-control" placeholder="Email">
+</div>
+
+<div class="col-md-6">
+<input id="pPhone" class="form-control" placeholder="Mobile Number">
+</div>
+
+<div class="col-md-6">
+<input id="pDate" type="date" class="form-control">
+</div>
+
+</div>
+
+<button class="btn btn-gradient mt-3" onclick="bookAppointment()">Book Appointment</button>
+
+<div id="bookStatus" class="mt-3"></div>
+
+</div>
+
+
+<!-- MY APPOINTMENTS -->
+
+<div class="card-dark mb-4">
+
+<h5 class="mb-3">My Appointments</h5>
+
+<div class="table-responsive">
+
+<table class="table table-hover">
+
+<thead>
+<tr>
+<th>Name</th>
+<th>Mobile</th>
+<th>Date</th>
+<th>Status</th>
+</tr>
+</thead>
+
+<tbody id="patientAppointments">
+<tr>
+<td colspan="4" class="text-center">
+<div class="loader"></div>
+</td>
+</tr>
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+
+<!-- AI SYMPTOM ANALYZER -->
+
+<div class="card-dark mb-4">
+
+<h5>AI Symptom Analyzer</h5>
+
+<textarea id="quickSymptom"
+class="form-control mb-3"
+placeholder="Example: fever headache body pain cough"></textarea>
+
+<button class="btn btn-gradient" onclick="quickCheck()">Analyze Symptoms</button>
+
+<div id="quickResult"></div>
+
+</div>
+
+
+<!-- SKIN ANALYZER -->
+
+<div class="card-dark">
+
+<h5>Skin Analyzer</h5>
+
+<input type="file" id="skinImage" class="form-control mb-3">
+
+<button class="btn btn-gradient" onclick="analyzeSkin()">Analyze Skin</button>
+
+<div id="skinResult"></div>
+
+</div>
+
+</div>
+
+
+<script>
+
+const API="http://127.0.0.1:5000"
+
+const userEmail=localStorage.getItem("userEmail")
+const userId=localStorage.getItem("userId")
+
+let skinLoading=false
+
+
+async function loadAppointments(){
+
+const tbody=document.getElementById("patientAppointments")
+
+try{
+
+const res=await fetch(API+"/api/admin/appointments")
+const data=await res.json()
+
+let list=data.appointments||[]
+
+// filter by logged user
+if(userEmail){
+list=list.filter(a=>a.email===userEmail)
+}
+
+// 🔥 SORT BY LATEST DATE (NEW LOGIC)
+list.sort((a,b)=> new Date(b.appointment_date) - new Date(a.appointment_date))
+
+tbody.innerHTML=""
+
+// 🔥 SHOW ONLY LATEST APPOINTMENT
+if(list.length > 0){
+
+let a=list[0]
+
+let status=a.status||"Pending"
+let statusClass="status-pending"
+
+if(status==="Approved") statusClass="status-approved"
+if(status==="Rejected") statusClass="status-rejected"
+
+tbody.innerHTML=`
+<tr>
+<td>${a.name}</td>
+<td>${a.phone}</td>
+<td>${a.appointment_date}</td>
+<td class="${statusClass}">${status}</td>
+</tr>
+`
+
+}else{
+
+tbody.innerHTML='<tr><td colspan="4" class="text-center">No appointments found</td></tr>'
+
+}
+
+}catch{
+
+tbody.innerHTML='<tr><td colspan="4">Server error</td></tr>'
+
+}
+
+}
+
+
+async function bookAppointment(){
+
+const msg=document.getElementById("bookStatus")
+
+const data={
+name:pName.value.trim(),
+email:pEmail.value.trim(),
+phone:pPhone.value.trim(),
+date:pDate.value
+}
+
+if(!data.name||!data.email||!data.phone||!data.date){
+
+msg.innerHTML='<div class="alert alert-warning">Fill all fields</div>'
+return
+}
+
+msg.innerHTML="Booking..."
+
+try{
+
+const res=await fetch(API+"/api/book-appointment",{
+method:"POST",
+headers:{"Content-Type":"application/json"},
+body:JSON.stringify(data)
+})
+
+const result=await res.json()
+
+if(result.success){
+
+msg.innerHTML='<div class="alert alert-success">Appointment booked successfully</div>'
+loadAppointments()
+
+}else{
+
+msg.innerHTML='<div class="alert alert-danger">'+result.error+'</div>'
+}
+
+}catch{
+
+msg.innerHTML='<div class="alert alert-danger">Server not connected</div>'
+
+}
+
+}
+
+
+/* AI SYMPTOM ANALYZER */
+
+async function quickCheck(){
+
+const box=document.getElementById("quickResult")
+const text=document.getElementById("quickSymptom").value.trim()
+
+if(!text){
+box.innerHTML='<div class="alert alert-warning">Enter symptoms</div>'
+return
+}
+
+box.innerHTML='<div class="alert alert-info">Analyzing symptoms...</div>'
+
+try{
+
+const res=await fetch(API+"/api/symptom-ai",{
+method:"POST",
+headers:{"Content-Type":"application/json"},
+body:JSON.stringify({message:text,user_id:userId})
+})
+
+const data=await res.json()
+
+if(!data.success){
+box.innerHTML='<div class="alert alert-danger">'+(data.error||"AI error")+'</div>'
+return
+}
+
+let medicine=data.prediction?.medicine||"Consult doctor"
+let dose=data.prediction?.dose||""
+let instruction=data.prediction?.instruction||""
+
+box.innerHTML=`
+<div class="result-box">
+<div class="result-title">AI Symptom Analysis</div>
+<div class="result-value"><b>Symptoms:</b></div>
+<div class="result-value">${text}</div>
+<br>
+<div class="result-value"><b>Suggested Medicine:</b></div>
+<div class="result-value"><b>${medicine}</b></div>
+${dose?`<div class="result-value">Dose: ${dose}</div>`:""}
+${instruction?`<div class="result-value">${instruction}</div>`:""}
+</div>
+`
+
+}catch{
+
+box.innerHTML='<div class="alert alert-danger">AI server not connected</div>'
+
+}
+
+}
+
+
+/* SKIN ANALYZER */
+
+async function analyzeSkin(){
+
+if(skinLoading) return
+
+const box=document.getElementById("skinResult")
+const file=document.getElementById("skinImage").files[0]
+
+if(!file){
+box.innerHTML='<div class="alert alert-warning">Upload image</div>'
+return
+}
+
+skinLoading=true
+
+const formData=new FormData()
+formData.append("image",file)
+formData.append("user_id",userId||"")
+
+box.innerHTML='<div class="alert alert-info">Analyzing image...</div>'
+
+try{
+
+const res=await fetch(API+"/api/image-ai",{
+method:"POST",
+body:formData
+})
+
+const data=await res.json()
+
+if(!data.success){
+
+box.innerHTML='<div class="alert alert-danger">Skin AI failed</div>'
+skinLoading=false
+return
+}
+
+box.innerHTML=`
+<div class="result-box">
+
+<div class="result-title">Skin Analysis Result</div>
+
+<div class="result-value">
+<b>Prediction:</b> ${data.prediction}
+</div>
+
+</div>
+`
+
+}catch{
+
+box.innerHTML='<div class="alert alert-danger">Skin AI server not connected</div>'
+
+}
+
+skinLoading=false
+
+}
+
+loadAppointments()
+
+</script>
+
+<script src="assets/js/vendor/bootstrap.min.js"></script>
+
+</body>
+</html>
